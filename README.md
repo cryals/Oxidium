@@ -244,7 +244,7 @@ bash scripts/package-linux.sh amd64
 
 ## Документация
 
-[Архитектура](docs/ARCHITECTURE.md) · [Схема БД](docs/DATABASE.md) · [Быстрый старт MCP](docs/mcp/QUICKSTART.md) · [80 инструментов MCP](docs/mcp/TOOLS.md) · [Безопасность MCP](docs/mcp/SECURITY.md) · [Примеры AI-сценариев](docs/mcp/EXAMPLES.md) · [Тестирование](docs/TESTING.md) · [Список изменений](CHANGELOG.md) · [Дорожная карта](ROADMAP.md)
+[Архитектура](docs/ARCHITECTURE.md) · [Схема БД](docs/DATABASE.md) · [Быстрый старт MCP](docs/mcp/QUICKSTART.md) · [80 инструментов MCP](docs/mcp/TOOLS.md) · [Безопасность MCP](docs/mcp/SECURITY.md) · [Примеры AI-сценариев](docs/mcp/EXAMPLES.md) · [Тестирование](docs/TESTING.md) · [Список изменений](CHANGELOG.md) · [Дорожная карта](ROADMAP.md) · [![M8ven Score](https://m8ven.ai/badge/mcp/cryals/oxidium)](https://m8ven.ai/mcp/cryals/oxidium?s=readme)
 
 ## Стек
 
